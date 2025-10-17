@@ -1,5 +1,6 @@
 "use client";
 
+import Work from "@/components/work";
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
@@ -146,62 +147,7 @@ export default function Home() {
       </section>
 
       {/* How We Work Section */}
-      <section
-        id="jak-dzialamy"
-        className="py-20 px-4 md:px-8 bg-black text-white"
-      >
-        <div className="container mx-auto">
-          <h2 className="text-6xl font-bold tracking-tighter mb-12 font-manrope">
-            JAK DZIAŁAMY
-          </h2>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {/* Step 1 */}
-            <div className="group">
-              <div className="aspect-square bg-white mb-4 overflow-hidden">
-                <div className="w-full h-full flex items-center justify-center bg-neutral-100 group-hover:bg-red-600 transition-colors duration-300">
-                  <span className="text-black text-8xl font-bold">01</span>
-                </div>
-              </div>
-              <h3 className="text-xl font-bold mb-2">Analiza i strategia</h3>
-              <p className="text-neutral-400">
-                Poznajemy Twoją firmę, analizujemy rynek i konkurencję, ustalamy
-                cele i strategię działania
-              </p>
-            </div>
-
-            {/* Step 2 */}
-            <div className="group">
-              <div className="aspect-square bg-white mb-4 overflow-hidden">
-                <div className="w-full h-full flex items-center justify-center bg-neutral-100 group-hover:bg-red-600 transition-colors duration-300">
-                  <span className="text-black text-8xl font-bold">02</span>
-                </div>
-              </div>
-              <h3 className="text-xl font-bold mb-2">Realizacja i wdrożenie</h3>
-              <p className="text-neutral-400">
-                Tworzymy materiały, uruchamiamy kampanie i wdrażamy zaplanowane
-                działania marketingowe
-              </p>
-            </div>
-
-            {/* Step 3 */}
-            <div className="group">
-              <div className="aspect-square bg-white mb-4 overflow-hidden">
-                <div className="w-full h-full flex items-center justify-center bg-neutral-100 group-hover:bg-red-600 transition-colors duration-300">
-                  <span className="text-black text-8xl font-bold">03</span>
-                </div>
-              </div>
-              <h3 className="text-xl font-bold mb-2">
-                Monitoring i optymalizacja
-              </h3>
-              <p className="text-neutral-400">
-                Śledzimy wyniki, analizujemy efektywność i optymalizujemy
-                działania dla lepszych rezultatów
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
+      <Work />
 
       {/* About Section */}
       <section id="o-nas" className="py-20 px-4 md:px-8 bg-neutral-50">
