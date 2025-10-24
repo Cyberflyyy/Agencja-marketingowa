@@ -139,8 +139,8 @@ export default function Home() {
               className="w-[400px] h-[400px] object-cover"
               src="/nazwa.png"
               alt="logo"
-              width={96}
-              height={96}
+              width={400}
+              height={400}
             />
           </div>
         </div>
